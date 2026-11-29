@@ -18,3 +18,6 @@ permissions:
 jobs:
   phpstan:
     uses: yii2-framework/actions/.github/workflows/phpstan.yml@4873e17a5d41412f13a94a616bc9d4b7eb66b93b # v2.0.3
+    with:
+      # ezyang/htmlpurifier, pulled in via yiisoft/yii2, does not support PHP 8.6 yet.
+      php-version: '["8.5"]'
