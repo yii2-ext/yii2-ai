@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   mutation:
-    uses: yii2-framework/actions/.github/workflows/infection.yml@4873e17a5d41412f13a94a616bc9d4b7eb66b93b # v2.0.3
+    uses: yii2-framework/actions/.github/workflows/infection.yml@e3e99bd1c54fb350911bf446690e6146acf7660d # v2.0.6
     with:
       command-options: --threads=max
       # ezyang/htmlpurifier, pulled in via yiisoft/yii2, does not support PHP 8.6 yet.
